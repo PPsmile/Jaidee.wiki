@@ -9,3 +9,7 @@ Persona
 
 UI Flow 
 https://www.img.in.th/image/4gWTBM
+
+Design Pattern ไม่มีเพราะว่าใช้ dialogflow
+
+Testing ให้ Users testing
