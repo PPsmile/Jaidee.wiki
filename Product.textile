@@ -8,5 +8,4 @@ Persona
 เป้าหมาย อยากได้ข้อมูลเกี่ยวกับวิชาที่เรียนในไลน์
 
 UI Flow 
-
-!https://www.img.in.th/image/4gWTBM!
+https://www.img.in.th/image/4gWTBM
